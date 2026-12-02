@@ -1,0 +1,27 @@
+/* Switchyard Sprint — page shell. The game itself draws everything on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a1120;
+  color: #f2e7c9;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #101c30;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.hint {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  color: #8fa3bd;
+  text-align: center;
+}
